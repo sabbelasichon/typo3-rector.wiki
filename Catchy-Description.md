@@ -36,3 +36,5 @@ You need some experience on the command line and writing PHP-Code. So it is more
 <img align="left" width="150" src="https://schreibersebastian.de/build/images/Seb_02.30f38a99.jpg"> TYPO3 since Version 3.5. He slipped in by mistake and never came out again. However, he sees himself more as a general PHP-Developer and regularly attends PHP conferences.   He speaks fluent Spanish, loves the country and its people. So it is only logical that he spends the summer holidays there with his wife and two children.
 
 If time still allows, he hits the strings or tennis balls hard in his spare time and places them in the corners. 
+
+[Twitter](https://twitter.com/schreiberten) [Website](https://schreibersebastian.de/#/)
