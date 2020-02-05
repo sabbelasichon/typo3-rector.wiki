@@ -23,8 +23,8 @@ In this workshop we will show you how Rector works, what can it do for you, but 
 You need some experience on the command line and writing PHP-Code. So it is more towards developers. 
 
 **What you need to get the most out of it?**
-* Bring your laptop. 
-* Bring your legacy code 
+* Bring your laptop with a decent IDE.
+* Bring your legacy code. 
 
 # Your hosts
 
