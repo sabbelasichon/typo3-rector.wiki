@@ -9,7 +9,8 @@ During TYPO3 migrations you may need to adjust your extensions because of breaki
 Literally everybody who wants to get the job done faster.
 
 **What will you know after the talk that you didn't know before?**
-???
+
+That you can forget what you knew before.
 
 # Content workshop
 **TYPO3 Rector; write code that fixes your code!**
