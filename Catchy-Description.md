@@ -18,6 +18,6 @@ In this workshop we will show you how Rector works, what can it do for you, but 
 Michiel has been working with PHP since 1996. He started working with the TYPO3 CMS enterprise content management framework in 2000. He loves to create and share useful tools for working with TYPO3 CMS. Throughout the years he has picked up many other languages and frameworks. He is always on the lookout for ways to expand and improve his toolchest. He loves exploring and learning new programming languages, frameworks and tools. He build whatever tool gets the job done.
 
 **Sebastian Schreiber**
-<img align="right" src="https://schreibersebastian.de/build/images/Seb_02.30f38a99.jpg"> TYPO3 since Version 3.5. He slipped in by mistake and never came out again. However, he sees himself more as a general PHP-Developer and regularly attends PHP conferences.   He speaks fluent Spanish, loves the country and its people. So it is only logical that he spends the summer holidays there with his wife and two children.
+<img align="left" width="150" src="https://schreibersebastian.de/build/images/Seb_02.30f38a99.jpg"> TYPO3 since Version 3.5. He slipped in by mistake and never came out again. However, he sees himself more as a general PHP-Developer and regularly attends PHP conferences.   He speaks fluent Spanish, loves the country and its people. So it is only logical that he spends the summer holidays there with his wife and two children.
 
 If time still allows, he hits the strings or tennis balls hard in his spare time and places them in the corners. 
