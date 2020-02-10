@@ -2,6 +2,18 @@ There is an explanation of how the basics work over in the [Rector Parent reposi
 
 Here we'll show common patterns used in creating the TYPO3 rectors.
 
+## Setting values
+You can not just assign string values to the methods you create:
+
+```php
+$firstArgument->value = 'info';
+```
+Instead, you need to do:
+
+```php
+$firstArgument->value = new Node\Scalar\String_('info');
+```
+
 ## Adding a line before or after the node
 
 You can add a line before or after the current node by using:
