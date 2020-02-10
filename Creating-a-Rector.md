@@ -13,7 +13,7 @@ Instead, you need to do:
 
 ```php
 $firstArgument->value = new Node\Scalar\String_('info');
-$firstArgument->value = $this->createBoolean(true);
+$firstArgument->value = $this->createTrue();
 ```
 
 ## Adding a line before or after the node
