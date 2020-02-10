@@ -3,15 +3,17 @@ There is an explanation of how the basics work over in the [Rector Parent reposi
 Here we'll show common patterns used in creating the TYPO3 rectors.
 
 ## Setting values
-You can not just assign string values to the methods you create:
+You can not just assign string values or booleans to the methods you create:
 
 ```php
 $firstArgument->value = 'info';
+$firstArgument->value = true;
 ```
 Instead, you need to do:
 
 ```php
 $firstArgument->value = new Node\Scalar\String_('info');
+$firstArgument->value = $this->createBoolean(true);
 ```
 
 ## Adding a line before or after the node
